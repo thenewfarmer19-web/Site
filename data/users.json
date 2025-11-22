@@ -1,0 +1,35 @@
+[
+    {
+        "id": "USER-18B11F2163081942",
+        "discord_name": "Liam_nl_",
+        "password": "$2y$12$ACempkfGGZM2SRoBGGHDUOBwiS.LyiYePj1.XCvd8Gx.YsdfySIt6",
+        "is_admin": true,
+        "is_police_chief": true,
+        "bank_account_id": "BANK-53B8325AE0A27B2F",
+        "characters": [],
+        "credit_score": 1000,
+        "created_at": "2025-11-22T10:09:02+00:00"
+    },
+    {
+        "id": "USER-74859C389BCA243C",
+        "discord_name": "MrBooBoo | FDRT\u2122 Team Captain",
+        "password": "$2a$12$UFqF9qjcW9udqkL5kBuHaO3YKdx4y2bgtuLvpqmzwj1OWApDWJeFu",
+        "is_admin": false,
+        "is_police_chief": false,
+        "bank_account_id": "BANK-245197E69EDEE3F3",
+        "characters": [],
+        "credit_score": 1000,
+        "created_at": "2025-11-22T10:10:37+00:00"
+    },
+    {
+        "id": "USER-AD65B6717A0F41BF",
+        "discord_name": "pyromemeac",
+        "password": "$2y$12$FN9GzDcVoTgWvosff2ru0Oh2u2S7vLqA1EmzmyXvTgHbZOqWpOGQK",
+        "is_admin": false,
+        "is_police_chief": false,
+        "bank_account_id": "BANK-480F177D61F9E74C",
+        "characters": [],
+        "credit_score": 1000,
+        "created_at": "2025-11-22T10:14:28+00:00"
+    }
+]

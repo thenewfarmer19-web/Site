@@ -1,0 +1,243 @@
+{
+    "site": {
+        "name": "BeamEstate",
+        "tagline": "East Coast RP Property & Vehicles",
+        "url": "http://localhost",
+        "timezone": "America/New_York"
+    },
+    "discord": {
+        "webhook_transactions": "https://discord.com/api/webhooks/1440615735360622623/zFNbMro5Ra9WyAOrfEGwnViTO7pZBQJgcMwfYOdj7eIl7u52tzRQfwFaVkwpktwmNEpb",
+        "webhook_admin_logs": "",
+        "webhook_police": "",
+        "webhook_suspicious": ""
+    },
+    "banking": {
+        "government_account_id": "GOVT-000001",
+        "tax_rate": 2.5,
+        "negative_balance_interest": 20.0,
+        "loan_interest_base": 5.0,
+        "starting_balance": 5000
+    },
+    "economy": {
+        "property_tax_rate": 0.1,
+        "vehicle_registration_fee": 100,
+        "license_fees": {
+            "driver": 500,
+            "commercial": 1000,
+            "gun": 2000,
+            "pilot": 5000,
+            "business": 10000
+        }
+    },
+    "insurance": {
+        "basic": {
+            "name": "Basic Coverage",
+            "monthly_cost": 50,
+            "coverage": "Liability only",
+            "vehicle_classes": [
+                "Economy"
+            ]
+        },
+        "standard": {
+            "name": "Standard Coverage",
+            "monthly_cost": 150,
+            "coverage": "Collision + Liability",
+            "vehicle_classes": [
+                "Economy",
+                "Sport",
+                "Luxury"
+            ]
+        },
+        "premium": {
+            "name": "Premium Coverage",
+            "monthly_cost": 300,
+            "coverage": "Full Coverage + Theft",
+            "vehicle_classes": [
+                "Economy",
+                "Sport",
+                "Luxury",
+                "Super",
+                "Hyper"
+            ]
+        }
+    },
+    "police": {
+        "ranks": [
+            {
+                "id": 1,
+                "name": "Cadet",
+                "permissions": [
+                    "view_records"
+                ],
+                "salary": 1000
+            },
+            {
+                "id": 2,
+                "name": "Officer",
+                "permissions": [
+                    "view_records",
+                    "issue_fines"
+                ],
+                "salary": 1500
+            },
+            {
+                "id": 3,
+                "name": "Senior Officer",
+                "permissions": [
+                    "view_records",
+                    "issue_fines",
+                    "arrest"
+                ],
+                "salary": 2000
+            },
+            {
+                "id": 4,
+                "name": "Corporal",
+                "permissions": [
+                    "view_records",
+                    "issue_fines",
+                    "arrest",
+                    "impound"
+                ],
+                "salary": 2500
+            },
+            {
+                "id": 5,
+                "name": "Sergeant",
+                "permissions": [
+                    "view_records",
+                    "issue_fines",
+                    "arrest",
+                    "impound",
+                    "edit_records"
+                ],
+                "salary": 3000
+            },
+            {
+                "id": 6,
+                "name": "Lieutenant",
+                "permissions": [
+                    "view_records",
+                    "issue_fines",
+                    "arrest",
+                    "impound",
+                    "edit_records",
+                    "manage_evidence"
+                ],
+                "salary": 3500
+            },
+            {
+                "id": 7,
+                "name": "Captain",
+                "permissions": [
+                    "view_records",
+                    "issue_fines",
+                    "arrest",
+                    "impound",
+                    "edit_records",
+                    "manage_evidence",
+                    "promote"
+                ],
+                "salary": 4000
+            },
+            {
+                "id": 8,
+                "name": "Chief",
+                "permissions": [
+                    "all"
+                ],
+                "salary": 5000
+            }
+        ],
+        "violation_presets": [
+            {
+                "name": "Speeding",
+                "fine": 200
+            },
+            {
+                "name": "Reckless Driving",
+                "fine": 500
+            },
+            {
+                "name": "Running Red Light",
+                "fine": 300
+            },
+            {
+                "name": "Illegal Parking",
+                "fine": 100
+            },
+            {
+                "name": "DUI",
+                "fine": 2000
+            },
+            {
+                "name": "Hit and Run",
+                "fine": 5000
+            }
+        ]
+    },
+    "vehicles": {
+        "classes": [
+            {
+                "id": "economy",
+                "name": "Economy",
+                "registration_fee": 100
+            },
+            {
+                "id": "sport",
+                "name": "Sport",
+                "registration_fee": 500
+            },
+            {
+                "id": "luxury",
+                "name": "Luxury",
+                "registration_fee": 1000
+            },
+            {
+                "id": "super",
+                "name": "Super",
+                "registration_fee": 2500
+            },
+            {
+                "id": "hyper",
+                "name": "Hyper",
+                "registration_fee": 5000
+            },
+            {
+                "id": "commercial",
+                "name": "Commercial",
+                "registration_fee": 750
+            },
+            {
+                "id": "emergency",
+                "name": "Emergency",
+                "registration_fee": 0
+            }
+        ],
+        "registration_periods": [
+            7,
+            30,
+            90,
+            180,
+            365
+        ]
+    },
+    "jobs": {
+        "pay_types": [
+            "hourly",
+            "action",
+            "hybrid"
+        ],
+        "default_jobs": []
+    },
+    "realestate": {
+        "agency_owner_id": null,
+        "commission_rate": 5.0
+    },
+    "system": {
+        "maintenance_mode": false,
+        "allow_registrations": true,
+        "max_characters_per_user": 3,
+        "default_car_spots": 1
+    }
+}

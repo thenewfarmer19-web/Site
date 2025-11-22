@@ -1,0 +1,37 @@
+[
+    {
+        "id": "GOVT-000001",
+        "type": "government",
+        "owner_id": null,
+        "balance": 0,
+        "created_at": "2025-11-21T20:52:43.109964"
+    },
+    {
+        "id": "BANK-A8A3BA03D2F961EB",
+        "type": "personal",
+        "owner_id": "USER-36BBEB058E1C51F8",
+        "balance": 50000,
+        "created_at": "2025-11-21T20:52:43.345648"
+    },
+    {
+        "id": "BANK-53B8325AE0A27B2F",
+        "type": "personal",
+        "owner_id": "USER-18B11F2163081942",
+        "balance": 5000,
+        "created_at": "2025-11-22T10:09:02+00:00"
+    },
+    {
+        "id": "BANK-245197E69EDEE3F3",
+        "type": "personal",
+        "owner_id": "USER-74859C389BCA243C",
+        "balance": 5000,
+        "created_at": "2025-11-22T10:10:37+00:00"
+    },
+    {
+        "id": "BANK-480F177D61F9E74C",
+        "type": "personal",
+        "owner_id": "USER-AD65B6717A0F41BF",
+        "balance": 5000,
+        "created_at": "2025-11-22T10:14:28+00:00"
+    }
+]

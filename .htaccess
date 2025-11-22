@@ -1,0 +1,14 @@
+# BeamEstate Security Configuration
+<Files "config.json">
+    Require all denied
+</Files>
+
+<FilesMatch "\.json$">
+    Require all denied
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Set default timezone
+php_value date.timezone "America/New_York"
